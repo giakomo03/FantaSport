@@ -1,1 +1,2 @@
 # FantaSport
+FantaSport is a small social web app where friends, gathered in leagues, build a hybrid roster of Serie A football players and Formula 1 drivers and compete in a league leaderboard, calculated based on the athletes' real stats. Each user can check out the rosters of other league members and compare their composition and scores. After testing several sports APIs, for now we only support Serie A and Formula 1, with possible future additions of other leagues and sports and, if time allows, the league itself as an entity (creator, maximum participants, elimination).
