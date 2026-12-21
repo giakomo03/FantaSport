@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
@@ -17,3 +18,7 @@ You can also try [the experimental native React Compiler support in plugin-react
 ## Expanding the Oxlint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+=======
+# FantaSport
+FantaSport is a small social web app where friends, gathered in leagues, build a hybrid roster of Serie A football players and Formula 1 drivers and compete in a league leaderboard, calculated based on the athletes' real stats. Each user can check out the rosters of other league members and compare their composition and scores. After testing several sports APIs, for now we only support Serie A and Formula 1, with possible future additions of other leagues and sports and, if time allows, the league itself as an entity (creator, maximum participants, elimination).
+>>>>>>> d71795d7ad4935e038963fd30a649434cc6981af
