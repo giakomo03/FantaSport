@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="border-t-3 border-indigo-600 bg-white">
       <div className="grid h-16 grid-cols-2 items-center px-6 text-sm text-slate-600">
         <span className="justify-self-start">
-          © {new Date().getFullYear()} Martinelli - Mattucci - Nanni
+          © {new Date().getFullYear()} FantaSport
         </span>
 
 
