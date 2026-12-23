@@ -1,6 +1,6 @@
 function HomeSection({ titolo, bottone, colore, immagine, alt = '', children }) {
   return (
-    <section className={`rounded-2xl border-2 border-current bg-white p-6 shadow-md ${colore}`}>
+    <section className={`rounded-2xl border-2 border-current bg-current/10 p-6 shadow-md ${colore}`}>
       
       <div className="mt-4 flex flex-col items-center gap-6 md:flex-row">
         {immagine && (
