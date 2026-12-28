@@ -6,6 +6,7 @@ import './App.css'
 import TopBar from './components/TopBar.jsx'
 import Footer from './components/Footer.jsx'
 import Home from './pages/Home.jsx'
+import Calcio from './pages/Calcio.jsx'
 
 function App() {
   
@@ -13,7 +14,7 @@ function App() {
   return (
     <div className="flex min-h-screen flex-col">
       <TopBar />
-      <main className="flex-1 p-4">
+      <main className="flex-1 bg-gray-100">
         <Home />      
       </main>
       <Footer />
