@@ -1,32 +1,46 @@
 import LogoLegaProva from '../assets/Logo_lega_prova.jpeg'
+import HeroHomeLega from '../components/HeroHomeLega.jsx'
+import HomeLegaCard from '../components/HomeLegaCard.jsx'   
+import ClassificaCard, { Squadra } from '../components/ClassificaCard.jsx'
+
+
+const rosa = [
+  { ruolo: 'C', nome: 'L. Mattucci', stat: '9 gol · 3 assist' },
+  { ruolo: 'P', nome: 'F. Nanni', stat: '212 pt · 2 vittorie' },
+]
+const svincolati = [
+  { ruolo: 'C', nome: 'G. Martinelli', stat: '7 gol · 1 assist' },
+  { ruolo: 'P', nome: 'C. Bucciarelli', stat: '96 pt · 0 vittorie' },
+]
+
 
 export default function HomeLega(){
     return(
         <>
-        <section className="flex flex-col items-start justify-start gap-8 px-10 py-12 md:flex-row md:items-center">
+        
+        <HeroHomeLega titolo="La Lega Veloce" immagine={LogoLegaProva} alt="Logo Lega">
+        </HeroHomeLega>
 
-            <img src={LogoLegaProva} alt="Logo Lega" className="h-auto w-72 md:w-80" />
+        <div className="grid grid-cols-1 gap-6 px-6 py-8 lg:grid-cols-3">
+            <HomeLegaCard titolo="La mia rosa" bottone="✎" lista={rosa} />
 
-            <div className="max-w-xl">
-                <h1 className="text-3xl font-extrabold uppercase text-indigo-600">
-                    La lega VELOCE
-                </h1>
-            </div>
+            <HomeLegaCard titolo="Svincolati" lista={svincolati} />
 
-            <div className="max-w-xl">
-                <h1 className="text-3xl font-extrabold uppercase text-indigo-600">
-                    Info lega
-                </h1>
-                <div className="mt-4 space-y-3 text-lg italic text-slate-700">
-                    <p>Numero partecipanti: x/10</p>
-                </div>
-            </div>
-            
-            <section className="flex-1 border-t-2 border-indigo-600 px-10 py-12 xl:border-t-0 xl:border-l-2">
-                <h2 className="text-3xl font-extrabold uppercase text-indigo-600">Classifica</h2>
-            </section>
+            <ClassificaCard titolo="Classifica lega">
+                <Squadra pos={1} nome="Real Pit Stop" punti={187} />
+                <Squadra pos={2} nome="Atletico Chicane" punti={172} />
+                <Squadra pos={3} nome="Dinamo DRS" punti={165} />
+                <Squadra pos={4} nome="Pole Position FC" punti={148} />
+                <Squadra pos={5} nome="Sporting Box" punti={133} />
+                <Squadra pos={6} nome="Grifoni Racing" punti={121} />
+                <Squadra pos={7} />
+                <Squadra pos={8} />
+                <Squadra pos={9} />
+                <Squadra pos={10} />
+            </ClassificaCard>
+        </div> 
 
-        </section>
+
         </>
     )
 }

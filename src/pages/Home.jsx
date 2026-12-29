@@ -4,7 +4,7 @@ import HomeCard from '../components/HomeCard.jsx'
 import fotoCalcio from '../assets/fotoCalcio.png'
 import fotoF1 from '../assets/fotoF1.png'
 import fotoLega from '../assets/fotoLeghe.jpeg'
-import Hero from '../components/Hero.jsx'
+import Hero from '../components/HeroHome.jsx'
 
 export default function Home() {
   return (
@@ -28,7 +28,7 @@ export default function Home() {
        
 
         <HomeSection titolo="La tua lega" bottone="La mia lega →" colore="text-indigo-600" immagine={fotoLega} alt="La tua lega">
-          <p>Crea la tua squadra composta da 5 calciatori e 2 piloti, modificarla in qualsiasi momento e sfidare i tuoi amici. Le prestazioni dei tuoi atleti ti porteranno al successo.</p>
+          <p>Crea la tua squadra composta da 5 calciatori e 2 piloti, modificala in qualsiasi momento e sfidare i tuoi amici. Le prestazioni dei tuoi atleti ti porteranno al successo.</p>
         </HomeSection>
       </div>
     </>

@@ -1,4 +1,4 @@
-function Hero({ titolo, immagine, alt = '', children }) {
+function HeroHome({ titolo, immagine, alt = '', children }) {
   return (
     <section className={`flex justify-center bg-indigo-950 px-5 py-5`}>
         <div className="grid w-full max-w-6xl grid-cols-1 items-center gap-10 md:grid-cols-2">
@@ -17,4 +17,4 @@ function Hero({ titolo, immagine, alt = '', children }) {
   )
 }
 
-export default Hero
+export default HeroHome
