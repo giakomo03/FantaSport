@@ -18,7 +18,7 @@ export default function HomeLega(){
     return(
         <>
         
-        <HeroHomeLega titolo="La Lega Veloce" immagine={LogoLegaProva} alt="Logo Lega">
+        <HeroHomeLega titolo="La Lega Veloce" immagine={LogoLegaProva} alt="Logo Lega" partecipanti={6}>
         </HeroHomeLega>
 
         <div className="grid grid-cols-1 gap-6 px-6 py-8 lg:grid-cols-3">
