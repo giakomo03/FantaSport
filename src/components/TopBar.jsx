@@ -4,7 +4,7 @@ const bottone = 'rounded-lg px-4 py-2 font-bold transition-colors'
 
 export default function TopBar() {
   return (
-    <header className="sticky top-0 z-50 border-b-1 border-gray-200 bg-gray-100 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b-1 border-gray-200 bg-white backdrop-blur">
       <nav className="grid h-20 grid-cols-3 items-center px-6">
         <div className="flex items-center gap-2 justify-self-start">
           <span>
