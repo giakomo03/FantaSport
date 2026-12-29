@@ -16,9 +16,9 @@ function HomeCard({ titolo, bottone, colore, immagine, alt = '', children }) {
         <h2 className="text-3xl font-bold uppercase leading-none text-white text-center">{titolo}</h2>
         <div className="text-white/85">{children}</div>
         {mostraBottone && (
-        <button className="mt-2 w-full cursor-pointer rounded-xl bg-white py-3 text-sm font-bold hover:bg-white/90">
-          {bottone}
-        </button>
+          <button className="mt-2 w-full cursor-pointer rounded-xl bg-white py-3 text-sm font-bold hover:bg-white/90">
+            {bottone}
+          </button>
         )}
       </div>
     </section>
