@@ -1,6 +1,6 @@
 const LOGO = "https://img.thesports.com/football/team/"
 
-const CLASSIFICA_DEFAULT = [
+ export const CLASSIFICA_DEFAULT = [
   { pos: 1, squadra: "Inter", pt: 39, v: 12, n: 3, p: 2, gf: 36, gs: 13, forma: "DWDDW", logo: "a8cd83c5eca342bbafa6ab8134c27e80" },
   { pos: 2, squadra: "Napoli", pt: 37, v: 11, n: 4, p: 2, gf: 30, gs: 12, forma: "WDLDD", logo: "9c738b85e092484ea03b3aab3fd68450" },
   { pos: 3, squadra: "Juventus", pt: 36, v: 11, n: 3, p: 3, gf: 31, gs: 15, forma: "WLWLW", logo: "3b1eace38b5847ab87a09bbdd885f1c4" },

@@ -1,4 +1,6 @@
 import Logo from '../assets/Logo_Fantasport.png'
+import FotoCalcio from '../assets/FotoCalcio.png'
+import FotoF1 from '../assets/FotoF1.png'
 
 const bottone = 'rounded-lg px-4 py-2 font-bold transition-colors'
 
@@ -16,10 +18,12 @@ export default function TopBar() {
         </div>
 
         <div className="flex justify-center gap-8">
-          <button className={`${bottone} text-green-800 text-2xl hover:bg-slate-100`}>
-            Calcio
+          <button className={`${bottone} flex items-center gap-2 text-2xl text-green-800 hover:bg-slate-100 `}>
+            <img src={FotoCalcio} alt="" className="h-15 w-15 object-contain" />
+            Serie A
           </button>
-          <button className={`${bottone} text-red-800 text-2xl hover:bg-slate-100`}>
+          <button className={`${bottone} flex items-center gap-2 text-2xl text-red-800 hover:bg-slate-100`}>
+            <img src={FotoF1} alt="" className="h-15 w-15 object-contain" />
             Formula 1
           </button>
         </div>

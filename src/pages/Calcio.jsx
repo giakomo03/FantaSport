@@ -1,9 +1,10 @@
 import ClassificaCard from "../components/ClassificaCard"
-  import { Squadra } from "../components/ClassificaCard"
-  import RisultatiCard from "../components/RisultatiCard"
-  import ClassificaCalcio from "../components/ClassificaCalcio"
-  import HomeCard from "../components/HomeCard"
+import { Squadra } from "../components/ClassificaCard"
+import RisultatiCard from "../components/RisultatiCard"
+import ClassificaCalcio from "../components/ClassificaCalcio"
+import HomeCard from "../components/HomeCard"
 import fotoCalcio from "../assets/fotoCalcio.png"
+import MarcatoriCard from "../components/MarcatoriCard"
 
   export const MARCATORI = [
   { pos: 1, nome: "M. Ferri", squadra: "Inter", gol: 18 },
@@ -120,31 +121,9 @@ export const ASSISTMAN = [
               <RisultatiCard/>
 
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-              <ClassificaCard titolo="Classifica Marcatori">
-                <div className="max-h-[655px] divide-y divide-slate-100 overflow-y-auto pr-1">
-                  {MARCATORI.map((giocatore) => (
-                    <Squadra
-                      key={giocatore.pos}
-                      pos={giocatore.pos}
-                      nome={giocatore.nome}
-                      punti={giocatore.gol}
-                    />
-                  ))}
-                </div>
-              </ClassificaCard>
+              <MarcatoriCard titolo="Classifica marcatori" lista={MARCATORI}/>
 
-              <ClassificaCard titolo="Classifica assistman">
-                <div className="max-h-[655px] divide-y divide-slate-100 overflow-y-auto pr-1">
-                  {ASSISTMAN.map((giocatore) => (
-                    <Squadra
-                      key={giocatore.pos}
-                      pos={giocatore.pos}
-                      nome={giocatore.nome}
-                      punti={giocatore.assist}
-                    />
-                  ))}
-                </div>
-              </ClassificaCard>
+              <MarcatoriCard titolo="Classifica assistman" lista={ASSISTMAN}/>
           </div>
           </div>
 

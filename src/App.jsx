@@ -9,42 +9,26 @@ import Home from './pages/Home.jsx'
 import Calcio from './pages/Calcio.jsx'
 import HomeLega from './pages/HomeLega.jsx'
 import F1 from './pages/F1.jsx'
+import Hero from './components/HeroHome.jsx'
+import Logo from './assets/Logo_Fantasport.png'
+
 
 function App() {
   
-
   return (
-    <div className="flex min-h-screen flex-col gap-10">
-        <div>
-        <TopBar />
-        <main className="flex-1 bg-gray-100">
-          <Home />      
-        </main>
-        <Footer />
-      </div>
-        <div>
-        <TopBar />
-        <main className="flex-1 bg-gray-100">
-          <Calcio/>      
-        </main>
-        <Footer />
-      </div>
-        <div>
-        <TopBar />
-        <main className="flex-1 bg-gray-100">
-          <F1/>      
-        </main>
-        <Footer />
-      </div>
-        <div>
-        <TopBar />
-        <main className="flex-1 bg-gray-100">
-          <HomeLega />      
-        </main>
-        <Footer />
-      </div>
-    </div>
+    <div className="flex min-h-screen flex-col">
+       
+      <TopBar />
+       
+      <main className="flex-1 bg-gray-100">
+        <div className="mx-auto w-full max-w-[90rem] px-6 py-6">
+          <Calcio />
+        </div>
+      </main>
 
+      <Footer />  
+
+    </div>
   )
 }
 
