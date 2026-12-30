@@ -14,13 +14,37 @@ function App() {
   
 
   return (
-    <div className="flex min-h-screen flex-col">
-      <TopBar />
-      <main className="flex-1 bg-gray-100">
-        <Home />      
-      </main>
-      <Footer />
+    <div className="flex min-h-screen flex-col gap-10">
+        <div>
+        <TopBar />
+        <main className="flex-1 bg-gray-100">
+          <Home />      
+        </main>
+        <Footer />
+      </div>
+        <div>
+        <TopBar />
+        <main className="flex-1 bg-gray-100">
+          <Calcio/>      
+        </main>
+        <Footer />
+      </div>
+        <div>
+        <TopBar />
+        <main className="flex-1 bg-gray-100">
+          <F1/>      
+        </main>
+        <Footer />
+      </div>
+        <div>
+        <TopBar />
+        <main className="flex-1 bg-gray-100">
+          <HomeLega />      
+        </main>
+        <Footer />
+      </div>
     </div>
+
   )
 }
 

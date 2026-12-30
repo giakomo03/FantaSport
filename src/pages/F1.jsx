@@ -3,6 +3,7 @@ import F1Calendar from '../components/F1Calendar.jsx'
 import HomeCard from '../components/HomeCard.jsx'
 import fotoF1 from '../assets/fotoF1.png'
 import F1ClassificaSwitch from '../components/F1ClassificaSwitch.jsx'
+import TabellaSchede from '../components/TabellaSchede.jsx'
 
 
 
@@ -152,19 +153,31 @@ const classificaCostruttori = [
     { pos: 11, scuderia: "Cadillac", vittorie: 0, punti: 0 },
 ]
 
+const schedeRisultati = [
+  { nome: 'Gara', righe: gara },
+  { nome: 'Qualifiche', righe: qualifiche },
+  { nome: 'Sprint', righe: sprint },
+  { nome: 'Griglia Sprint', righe: qualificheSprint },
+]
+
+const schedeClassifica = [
+  { nome: 'Piloti', righe: classificaPiloti },
+  { nome: 'Costruttori', righe: classificaCostruttori },
+]/*
+
     return(
         <>
             <section className="grid grid-cols-1 items-start gap-6 px-6 py-8 lg:grid-cols-3">
             
                 <div className="flex flex-col rounded-3xl gap-6 lg:col-span-2">
                         <F1Calendar calendario={{precedente: "GP dell'Azerbaijan", corrente: "GP di Singapore", successivo: "GP degli Stati Uniti"}} />
-                            <F1ResultsCard titolo="Risultati Gran Premio" lista={gara} />
-                            <F1ResultsCard titolo="Risultati Qualifiche" lista={qualifiche} />
+                            <F1ResultsCard titolo="Risultati Gran Premio" lista={gara}  />
+                            <F1ResultsCard titolo="Risultati Qualifiche" lista={qualifiche}     />
 
                     <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
 
-                            {/* <F1ResultsCard titolo="Risultati Gara Sprint" lista={sprint} /> */}
-                            {/*<F1ResultsCard titolo="Griglia Sprint" lista={qualificheSprint} />  */}
+                         < F1ResultsCard titolo="Risultati Gara Sprint" lista={sprint} />
+                            <F1ResultsCard titolo="Griglia Sprint" lista={qualificheSprint}  />  
                         </div>
                     </div>
                 
@@ -175,7 +188,22 @@ const classificaCostruttori = [
                         <F1ResultsCard titolo="Classifica Piloti" lista={classificaPiloti} />
                     </div>
             </section>
+    */
 
+    return(
+        <>
+            <section className="grid grid-cols-1 items-start gap-6 px-6 py-8 lg:grid-cols-3">
+                <div className="flex flex-col rounded-3xl gap-6 lg:col-span-2">
+                        <F1Calendar calendario={{precedente: "GP dell'Azerbaijan", corrente: "GP di Singapore", successivo: "GP degli Stati Uniti"}} />
+                        <TabellaSchede titolo="Risultati" schede={schedeRisultati} />
+
+                </div>
+
+                <div className="lg:col-span-1 gap-6 flex flex-col"> 
+                    <HomeCard titolo="Formula 1" colore="text-red-800" immagine={fotoF1} alt="Formula 1" />
+                    <TabellaSchede titolo="Classifica" schede={schedeClassifica} compatta />
+                </div>
+            </section>
 
         </>
     )
